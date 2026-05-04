@@ -1,0 +1,2 @@
+# HELLO!!!
+This is my attempt to learn how to make an applicaiton using electron! Hopefuly this turns out well. My goal is to make a cozy and asthetic website. I'm also going to try to learn how to write good-style css, and learn the election framework. (This is also written like this so I'm forced to update it when I'm finshed :P)
