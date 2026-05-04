@@ -3,13 +3,13 @@
 }
 
 @font-face {
-  font-family: 'Pixelify Sans';
-  src: url(assets/fonts/PixelifySans-VariableFont_wght.ttf);
+  font-family: "Pixelify Sans";
+  src: url("assets/fonts/PixelifySans-VariableFont_wght.ttf");
 }
 
 @font-face {
-  font-family: 'Pixelboy';
-  src: url(assets/fonts/Pixeboy.ttf);
+  font-family: "Pixelboy";
+  src: url("assets/fonts/Pixeboy.ttf");
 }
 
 body {
@@ -23,16 +23,24 @@ body {
 
 .app {
   display: flex;
-  justify-content: center;
   flex-direction: column;
+  justify-content: center;
   padding: 1em;
-  opacity: 0.9;
-  background-image: url(assets/outer-frame-bg.png);
+  background-image: url("assets/outer-frame-bg.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+  opacity: 1;
+  transition: opacity 0.2s ease;
 }
 
+.app.blurred {
+  opacity: 0.85;
+}
+
+.app:hover {
+  opacity: 1;
+}
 
 button,
 input,
@@ -44,12 +52,12 @@ select {
 
 .title {
   display: flex;
-  padding: 0.25rem;
   justify-content: center;
   align-items: center;
   gap: 0.625em;
   margin: 10px;
   margin-top: -5px;
+  padding: 0.25rem;
   border-radius: 6.25rem;
   border: 1px solid rgba(168, 77, 232, 0.5);
   background: rgba(209, 164, 255, 0.4);
@@ -61,12 +69,11 @@ select {
 
 #calendar {
   display: flex;
-  width: 11.25rem;
-  height: 10.0625rem;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  opacity: 0.8;
+  width: 11.25rem;
+  height: 10.0625rem;
   background-image: url("assets/inner-frame-bg.png");
   background-size: cover;
   background-repeat: no-repeat;
@@ -75,29 +82,33 @@ select {
 }
 
 #day {
-  color: #FFF;
+  display: block;
+  margin: 0 auto;
+  color: #ffffff;
   text-align: center;
-  -webkit-text-stroke-width: 1.5px;
-  -webkit-text-stroke-color: #B58CD9;
-  font-family: 'Pixelboy';
+  font-family: "Pixelboy";
   font-size: 8.5rem;
-  font-style: normal;
   font-weight: 400;
-  line-height: 1.25rem;
+  line-height: 6rem;
   letter-spacing: 0.45rem;
-  display: flex;
-  width: 11.25rem;
-  height: 4.4375rem;
-  flex-direction: column;
-  justify-content: center;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color: #b58cd9;
 }
 
 #month {
-  color: #B58CD9;
-  font-family: 'Pixelboy';
-  letter-spacing: 3px;
-  font-size: 200%;
-  white-space: nowrap;
-  text-align: center;
   width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  font-family: "Pixelboy";
+  font-size: 200%;
+  color: #b58cd9;
+}
+#month {
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  font-family: "Pixelboy";
+  font-size: 200%;
+  letter-spacing: 30%rem;
+  color: #b58cd9;
 }
